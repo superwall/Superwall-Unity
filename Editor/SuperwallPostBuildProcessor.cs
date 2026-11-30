@@ -24,7 +24,7 @@ namespace Superwall.Editor
         // 4.12.10 added the custom callback API the bridge calls. 4.19.1 keeps a paywall to the
         // orientations the game allows (Screen.autorotateTo*), and stops it leaving the game
         // rotated after it closes. native-sdk-bump.yml rewrites this line.
-        public const string SuperwallKitMinimumVersion = "4.19.1";
+        public const string SuperwallKitMinimumVersion = "4.19.2";
 
         // SuperwallKit 4.18.0 raised its deployment target from iOS 13 to iOS 15.
         private const string MinimumIOSVersion = "15.0";

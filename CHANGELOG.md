@@ -93,6 +93,7 @@ All notable changes to this package will be documented in this file.
 
 ### Dependencies
 * Android: pins the native SDK to 2.10.2 (was `2.10.0`). [View Android SDK release notes](https://github.com/superwall/Superwall-Android/releases/tag/2.10.2).
+* iOS: pins the native SDK to 4.19.2 (was `4.19.1`). The exported Xcode project now requires SuperwallKit from 4.19.2 up to the next major version. [View iOS SDK release notes](https://github.com/superwall/Superwall-iOS/releases/tag/4.19.2).
 
 ## [0.6.0]
 

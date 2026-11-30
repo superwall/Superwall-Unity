@@ -24,7 +24,7 @@ namespace Superwall.Editor.Tests
         {
             var minimum = System.Version.Parse(SuperwallPostBuildProcessor.SuperwallKitMinimumVersion);
 
-            Assert.GreaterOrEqual(minimum, new System.Version(4, 19, 1));
+            Assert.GreaterOrEqual(minimum, new System.Version(4, 19, 2));
             Assert.Less(minimum, new System.Version(5, 0, 0));
         }
 
@@ -38,6 +38,7 @@ namespace Superwall.Editor.Tests
         }
 
         [TestCase("4.12.10")]
+        [TestCase("4.19.1")]
         [TestCase("\"4.0.0\"")]
         public void RaiseSuperwallKitPackageRequirement_RaisesAnOlderMinimum(string minimum)
         {
@@ -48,7 +49,7 @@ namespace Superwall.Editor.Tests
                 SuperwallPostBuildProcessor.RaiseSuperwallKitPackageRequirement(Pbxproj(url, minimum)));
         }
 
-        [TestCase("4.19.1")]
+        [TestCase("4.19.2")]
         [TestCase("9.0.0")]
         public void RaiseSuperwallKitPackageRequirement_KeepsTheCurrentOrANewerMinimum(string minimum)
         {
