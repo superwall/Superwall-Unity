@@ -1,7 +1,7 @@
 # Changelog
 All notable changes to this package will be documented in this file.
 
-## [Unreleased]
+## [0.7.1]
 
 ### Fixes
 * Android: fixes a Fullscreen paywall leaving a strip of the game showing across the top 5% of the screen, over the top of the paywall, until the device was rotated. Seen on Samsung phones and tablets with the default in-window presentation. Fixed in the Android SDK 2.11.0.
